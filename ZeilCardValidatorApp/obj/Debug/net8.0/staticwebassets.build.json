@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "bEgxtQdUGefTRjprbef8Kas2D3skXEfsMns+nNxAk/w=",
+  "Source": "ZeilCardValidatorApp",
+  "BasePath": "_content/ZeilCardValidatorApp",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
